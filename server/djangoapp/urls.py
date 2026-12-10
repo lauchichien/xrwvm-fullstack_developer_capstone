@@ -5,6 +5,7 @@ from django.conf import settings
 from . import views
 
 app_name = 'djangoapp'
+
 urlpatterns = [
     # Registration
     path(route='register', view=views.registration, name='register'),
@@ -17,7 +18,7 @@ urlpatterns = [
 
     # Get car models
     path(route='get_cars', view=views.get_cars, name='getcars'),
-    
+
     # path for dealer reviews view
 
     # path for add a review view
